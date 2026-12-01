@@ -46,7 +46,7 @@ copybutton_prompt_is_regexp = True
 copybutton_remove_prompts = True
 
 templates_path = ['_templates']
-exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '_extra']
 
 
 
@@ -63,3 +63,6 @@ html_context = {
     'github_version': 'main',
     'conf_py_path': '/docs/',
 }
+
+# Static apps copied verbatim into the site root (e.g. /Ashland/)
+html_extra_path = ['_extra']
